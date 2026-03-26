@@ -1,0 +1,67 @@
+Introduction to Excel
+
+Excel 
+rows 
+columns
+
+
+Name box
+Formula bar
+Column Name - A, B, C...AA, AB.... 16386 col
+Row number - 1,2,3.... 10,48,576
+
+
+Normal View		- Working
+Page layout view	- Page setting, header/footer
+Page break preview	- Printing / Checking
+
+A1
+B28
+unique cell address
+
+16386 columns
+1048576 rows
+
+
+Ctrl + right arrow
+Ctrl + left arrow
+
+Ctrl + down arrow
+Ctrl + up arrow
+
+
+Navigate within an excel sheet
+>>Arrow keys
+>>PgUp PgDn
+>>Mouse pointer
+>>Enter key
+>>Shift enter
+>>Tab keys
+>>Home and End keys
+
+
+Enter key - confirmation of entering data to a cell.
+Ctrl + Enter - To enter data and stay in the same cell.
+
+
+Text entered in a cell is left aligned
+Number entered in a cell is right aligned
+
+
+Wrap text - Text appear in multiple lines
+
+Insert / Delete columns and rows
+
+Merge cells:
+Combine two or more cells into one cell.
+
+
+You can add sheet or delete sheet
+You can also rename a sheet
+
+
+Fill series
+
+Generate sequence of numbers, dates, weekday and month names.
+Copy formula from one cell to another
+Copy text from one cell to another
